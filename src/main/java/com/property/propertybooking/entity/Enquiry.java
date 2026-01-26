@@ -1,8 +1,15 @@
 package com.property.propertybooking.entity;
 
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.Setter;
+
 import java.time.LocalDateTime;
 
+
+
+@Getter
+@Setter
 @Entity
 @Table(name = "enquiries")
 public class Enquiry {

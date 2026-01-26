@@ -24,4 +24,10 @@ public interface UserRepository extends JpaRepository<User, Long> {
     
 	// Search users by name (pagination)
 	Page<User> findByNameContainingIgnoreCase(String search, PageRequest pageable);
+	
+	
+	
+	// Count users by role (ADMIN / OWNER / USER)
+    // Used in Admin Dashboard stats
+    long countByRole(Role role);
 }
